@@ -1,0 +1,11 @@
+cython
+matplotlib
+scikit-learn
+scipy
+pymunk==5.7.0
+pygame==2.5.2
+pillow==10.0.1
+numpy
+noise==1.2.2
+torch
+torchvision

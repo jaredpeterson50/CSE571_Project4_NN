@@ -1,0 +1,12 @@
+---
+:id: 291241751
+:submitters:
+- :name: Jared Peterson
+  :email: japete19@asu.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-11-21 00:09:27.833776000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-11-20 16:09:27.833776000 Z
+:status: processed
+:score: 175.0
